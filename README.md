@@ -4,7 +4,7 @@ A minimal Chrome theme in a gentle, orange palette, by Miguel Euraque.
 
 A soft peach frame, a pale cream-orange toolbar and new tab page, and warm gray text. It is the gentle orange of orange juice, fresh and warm without shouting.
 
-![Minimalist Orange Juice Theme Preview](images/preview.png)
+![Minimalist Orange Juice Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
